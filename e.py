@@ -26,3 +26,12 @@ print(f"Cleaned email: '{clean_email}'")
 
 name_badge = clean_name.upper()
 print(f'Name badge: {name_badge}')
+
+job_title = 'sOFTWARE ENGINEER'
+clean_title = job_title.capitalize()
+print(f'Job title: {clean_title}')
+
+at_pos = clean_email.find('@')
+email_user = clean_email[:at_pos]
+print(f'Email: {clean_email}')
+print(f'Username: {email_user}')
